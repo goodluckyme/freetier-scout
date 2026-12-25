@@ -1,0 +1,22 @@
+[
+ {"name":"Tavily","category":"search","free_quota":"1000 credits/mo","card_required":false,"notes":"web search API, resets on the 1st"},
+ {"name":"Exa","category":"search","free_quota":"$20 signup + $10/mo","card_required":false,"notes":"neural search"},
+ {"name":"Deepgram","category":"speech","free_quota":"$200 credit, no expiry","card_required":false,"notes":"speech to text"},
+ {"name":"Firecrawl","category":"scraping","free_quota":"1025 credits/mo","card_required":false,"notes":"web scraping to markdown"},
+ {"name":"Hyperbrowser","category":"browser","free_quota":"5000 credits/mo","card_required":false,"notes":"hosted browser sessions"},
+ {"name":"Kernel","category":"browser","free_quota":"$5/mo","card_required":false,"notes":"browser infrastructure"},
+ {"name":"Steel","category":"browser","free_quota":"$30 one-time","card_required":false,"notes":"browser API, captcha needs top-up"},
+ {"name":"Browserless","category":"browser","free_quota":"1000 units/mo","card_required":false,"notes":"headless chrome"},
+ {"name":"Z.AI GLM Flash","category":"llm","free_quota":"free per token, rate limited","card_required":false,"notes":"GLM flash models"},
+ {"name":"Gemini Flash","category":"llm","free_quota":"free tier daily quota","card_required":false,"notes":"multimodal, function calling"},
+ {"name":"Groq","category":"llm","free_quota":"free tier rate limited","card_required":false,"notes":"fast inference, open-weight models"},
+ {"name":"Cerebras","category":"llm","free_quota":"free tier daily tokens","card_required":false,"notes":"very fast inference"},
+ {"name":"OpenRouter free","category":"llm","free_quota":":free models rate limited","card_required":false,"notes":"many models one key"},
+ {"name":"Sentry Developer","category":"observability","free_quota":"5k errors + 5M spans/mo","card_required":false,"notes":"agent tracing included"},
+ {"name":"Cloudflare Workers","category":"hosting","free_quota":"100k requests/day","card_required":false,"notes":"edge functions + KV"},
+ {"name":"Altare Always Free","category":"hosting","free_quota":"4GB RAM 1 server","card_required":false,"notes":"no card, mobile verify"},
+ {"name":"Route64","category":"network","free_quota":"200 Mbit/s tunnel","card_required":false,"notes":"WireGuard IPv6 tunnel"},
+ {"name":"Fish Audio s3-pro-free","category":"speech","free_quota":"free fair use","card_required":false,"notes":"text to speech"},
+ {"name":"Keenable","category":"search","free_quota":"keyless public search","card_required":false,"notes":"web search"},
+ {"name":"Bright Data MCP","category":"scraping","free_quota":"free tier credits","card_required":false,"notes":"scraping MCP server"}
+]
